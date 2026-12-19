@@ -31,6 +31,7 @@ These apply in every repo and override plugin and skill defaults (e.g. a skill's
 - Don't hand-fix formatting. Repos that enforce a style format it with a tool (pre-commit hooks, Biome through lint-staged, a package.json script): run that, or leave it to the hook. Only fix lint findings that aren't formatting.
 - JavaScript: pnpm, not npm.
 - Java: use the current language level (Java 25): `static void main` without `public`, records, pattern matching, `_` for unused variables.
+- SQL files I run go through DataGrip, which stores raw line breaks inside string literals as CRLF: write multi-line text as `E''` strings with `\n` escapes.
 - GitHub Actions workflows follow `docs/workflows.md` in BSStudio/.github.
 
 ## Memory
